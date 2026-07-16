@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Defender",
+  "slug": "defender",
+  "repo": "professor-ori-defender",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 13752,
+  "active_days": 470,
+  "first_seen": "2025-02-26T13:48:23.433000+00:00",
+  "last_seen": "2026-07-07T12:27:32.287000+00:00",
+  "top_channels": [
+    {
+      "channel": "✍️defenders-log",
+      "messages": 2754
+    },
+    {
+      "channel": "general",
+      "messages": 1753
+    },
+    {
+      "channel": "kattt-log",
+      "messages": 1148
+    },
+    {
+      "channel": "✝️🌅tiantmin-log",
+      "messages": 475
+    },
+    {
+      "channel": "☯️fnord-log",
+      "messages": 436
+    },
+    {
+      "channel": "✍️eval-log",
+      "messages": 417
+    },
+    {
+      "channel": "🎨🕹️emergent-log",
+      "messages": 410
+    },
+    {
+      "channel": "ori-infrastructure-mvp",
+      "messages": 344
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Kattt",
+      "count": 422
+    },
+    {
+      "handle": "Tim",
+      "count": 307
+    },
+    {
+      "handle": "Emergent",
+      "count": 268
+    },
+    {
+      "handle": "Hephaistos Fnord",
+      "count": 267
+    },
+    {
+      "handle": "unknown_user_7e0c5a1073",
+      "count": 209
+    },
+    {
+      "handle": "Metasyn",
+      "count": 204
+    },
+    {
+      "handle": "eval laden",
+      "count": 201
+    },
+    {
+      "handle": "patcon",
+      "count": 174
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/defender?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.501314+00:00"
+}

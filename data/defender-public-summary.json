@@ -1,0 +1,464 @@
+{
+  "schema": "bipu-defender-public-receipts/v0",
+  "generated_at": "2026-07-16T22:44:20.998144+00:00",
+  "source_boundary": "Derived public-safe summary only. Raw Community Archive JSON, raw Discord message text, numeric Discord IDs, private exports, and credentials are not copied into this repo.",
+  "twitter": {
+    "handle": "DefenderOfBasic",
+    "source": "mind-lab-defender public tweet corpus summary (raw JSONL not committed here)",
+    "public_corpus_note": "Public tweets from Community Archive / Mind Lab local corpus; raw JSONL not committed here.",
+    "tweet_rows_visible": 48852,
+    "non_retweet_text_rows": 44672,
+    "date_range": {
+      "first": "2023-07-18T13:01:44+00:00",
+      "last": "2026-06-22T16:26:00+00:00"
+    },
+    "visible_metrics_total": {
+      "likes_visible": 976807,
+      "reposts_visible": 116169
+    },
+    "theme_counts": {
+      "internet arguments / good faith repair": 5488,
+      "legibility / creative illegibility": 383,
+      "basic / universal basic / defense": 360,
+      "memetics / narrative spears": 2652,
+      "AI / models / agents": 2173,
+      "public infrastructure / ORI": 1583,
+      "autism / social rules / perception": 1349,
+      "power / money / status / extraction": 2496
+    },
+    "top_terms": [
+      {
+        "term": "it's",
+        "count": 11654
+      },
+      {
+        "term": "don't",
+        "count": 5405
+      },
+      {
+        "term": "way",
+        "count": 4399
+      },
+      {
+        "term": "see",
+        "count": 4282
+      },
+      {
+        "term": "i'm",
+        "count": 4160
+      },
+      {
+        "term": "get",
+        "count": 3983
+      },
+      {
+        "term": "something",
+        "count": 3198
+      },
+      {
+        "term": "work",
+        "count": 3080
+      },
+      {
+        "term": "lot",
+        "count": 3049
+      },
+      {
+        "term": "yes",
+        "count": 3021
+      },
+      {
+        "term": "other",
+        "count": 2943
+      },
+      {
+        "term": "need",
+        "count": 2898
+      },
+      {
+        "term": "now",
+        "count": 2891
+      },
+      {
+        "term": "where",
+        "count": 2845
+      },
+      {
+        "term": "you're",
+        "count": 2644
+      },
+      {
+        "term": "time",
+        "count": 2633
+      },
+      {
+        "term": "very",
+        "count": 2625
+      },
+      {
+        "term": "feel",
+        "count": 2621
+      },
+      {
+        "term": "there's",
+        "count": 2520
+      },
+      {
+        "term": "that's",
+        "count": 2496
+      },
+      {
+        "term": "same",
+        "count": 2394
+      },
+      {
+        "term": "find",
+        "count": 2370
+      },
+      {
+        "term": "right",
+        "count": 2366
+      },
+      {
+        "term": "co/",
+        "count": 2331
+      },
+      {
+        "term": "some",
+        "count": 2324
+      }
+    ],
+    "selected_public_tweets": [
+      {
+        "created_at": "2024-10-15T13:31:22+00:00",
+        "tweet_id": "1846182079433670951",
+        "url": "https://x.com/DefenderOfBasic/status/1846182079433670951",
+        "text": "hell yeah, I called it 4 months ago. https://t.co/ElLIHfe7L4 https://t.co/iKJBAdUKj0",
+        "visible_engagement": 206179,
+        "likes_visible": 180417,
+        "reposts_visible": 12881
+      },
+      {
+        "created_at": "2024-11-26T16:01:11+00:00",
+        "tweet_id": "1861440069778702793",
+        "url": "https://x.com/DefenderOfBasic/status/1861440069778702793",
+        "text": "i've never even contemplated this idea that fire COULD BE INVISIBLE??? https://t.co/097t9gisQ9",
+        "visible_engagement": 22653,
+        "likes_visible": 20549,
+        "reposts_visible": 1052
+      },
+      {
+        "created_at": "2025-01-15T15:24:18+00:00",
+        "tweet_id": "1879550182137950454",
+        "url": "https://x.com/DefenderOfBasic/status/1879550182137950454",
+        "text": "has anyone written about the phenomenon where autists go from really bad socializing to being way better than the average normie once they realize the game has rules that you can debug & create new rules?",
+        "visible_engagement": 21932,
+        "likes_visible": 19206,
+        "reposts_visible": 1363
+      },
+      {
+        "created_at": "2024-06-13T02:28:14+00:00",
+        "tweet_id": "1801079099546304983",
+        "url": "https://x.com/DefenderOfBasic/status/1801079099546304983",
+        "text": "I think about this lock a lot  it's not going to be replaced with something higher tech. Because this lock serves an important function: it is security that is easily verifiable by the user. It's not enough that it's secure, it needs to be clear why it's secure to the user https://t.co/73jOOZwi6I",
+        "visible_engagement": 13458,
+        "likes_visible": 12486,
+        "reposts_visible": 486
+      },
+      {
+        "created_at": "2024-08-30T13:51:56+00:00",
+        "tweet_id": "1829517412460540379",
+        "url": "https://x.com/DefenderOfBasic/status/1829517412460540379",
+        "text": "the most damaging thing that school, homework, and the 9-5 does to the human soul is making you feel like there's an amount of work you can do after which you'll be \"done\"",
+        "visible_engagement": 13451,
+        "likes_visible": 11921,
+        "reposts_visible": 765
+      },
+      {
+        "created_at": "2024-10-15T13:31:23+00:00",
+        "tweet_id": "1846182081820287236",
+        "url": "https://x.com/DefenderOfBasic/status/1846182081820287236",
+        "text": "they're literally talking. it's just a matter of time before we can generate these calls too and have inter-species communication https://t.co/pu5L7WxXK1",
+        "visible_engagement": 11458,
+        "likes_visible": 10934,
+        "reposts_visible": 262
+      },
+      {
+        "created_at": "2024-08-02T14:58:13+00:00",
+        "tweet_id": "1819387234061103296",
+        "url": "https://x.com/DefenderOfBasic/status/1819387234061103296",
+        "text": "one of the most popular tools I ever made was this thing to explain how JPEG images are created out of these mathematical patterns  made in a couple hours for a talk, didn't even bother trying to style it/make it look good. https://t.co/jpqRAEDLVZ",
+        "visible_engagement": 10076,
+        "likes_visible": 8406,
+        "reposts_visible": 835
+      },
+      {
+        "created_at": "2024-10-23T15:45:24+00:00",
+        "tweet_id": "1849114910359212063",
+        "url": "https://x.com/DefenderOfBasic/status/1849114910359212063",
+        "text": "I still can't believe the real bottleneck to doing great things in society isn't time or money or resources, it's finding competent people who care",
+        "visible_engagement": 9967,
+        "likes_visible": 7951,
+        "reposts_visible": 1008
+      },
+      {
+        "created_at": "2025-06-10T13:02:37+00:00",
+        "tweet_id": "1932423154086867451",
+        "url": "https://x.com/DefenderOfBasic/status/1932423154086867451",
+        "text": "ok I figured out how this works. People who think that social interaction is confusing & the rules are random keep trying to figure out the rules, but there is a layer of underlying rules that is much more predictable https://t.co/i2Hybvshtr",
+        "visible_engagement": 9343,
+        "likes_visible": 8209,
+        "reposts_visible": 567
+      },
+      {
+        "created_at": "2024-10-15T13:31:23+00:00",
+        "tweet_id": "1846182083938419027",
+        "url": "https://x.com/DefenderOfBasic/status/1846182083938419027",
+        "text": "they literally have different \"words\" for different predators. They are talking (and it takes them time to learn to use the language correctly as they mature!!!) https://t.co/WK7Yzg7zTF",
+        "visible_engagement": 9212,
+        "likes_visible": 8720,
+        "reposts_visible": 246
+      }
+    ]
+  },
+  "substack": {
+    "source": "mind-lab-defender public Substack markdown summary (raw fetched pages not copied here)",
+    "post_count": 9,
+    "posts": [
+      {
+        "title": "A trick to dissolve social anxiety: close your eyes",
+        "source": "https://defenderofthebasic.substack.com/p/a-trick-to-dissolve-social-anxiety",
+        "date": "2024-05-09T23:51:47+00:00",
+        "word_count": 849
+      },
+      {
+        "title": "Anatomy of an internet argument",
+        "source": "https://defenderofthebasic.substack.com/p/anatomy-of-an-internet-argument",
+        "date": "2024-09-02T19:18:12+00:00",
+        "word_count": 1691
+      },
+      {
+        "title": "Equations are very confusing if you don't know what \"X\" represents",
+        "source": "https://defenderofthebasic.substack.com/p/equations-are-very-confusing-if-you",
+        "date": "2024-03-27T13:26:58+00:00",
+        "word_count": 760
+      },
+      {
+        "title": "Going Viral for a Bird Science Tweet : A Post-Mortem",
+        "source": "https://defenderofthebasic.substack.com/p/going-viral-for-a-bird-science-tweet",
+        "date": "2024-10-17T15:45:29+00:00",
+        "word_count": 860
+      },
+      {
+        "title": "How to avoid being legible (and why it's good)",
+        "source": "https://defenderofthebasic.substack.com/p/how-to-avoid-being-legible-and-why",
+        "date": "2024-05-10T11:50:54+00:00",
+        "word_count": 1193
+      },
+      {
+        "title": "How to spot a genuinely happy waitress",
+        "source": "https://defenderofthebasic.substack.com/p/how-to-spot-a-genuinely-happy-waitress",
+        "date": "2024-03-14T12:29:36+00:00",
+        "word_count": 860
+      },
+      {
+        "title": "It's rude to ask for cognitive labor before establishing trust",
+        "source": "https://defenderofthebasic.substack.com/p/its-rude-to-ask-for-cognitive-labor",
+        "date": "2024-11-01T16:34:15+00:00",
+        "word_count": 890
+      },
+      {
+        "title": "Narrative Spears",
+        "source": "https://defenderofthebasic.substack.com/p/narrative-spears",
+        "date": "2024-09-29T14:50:46+00:00",
+        "word_count": 542
+      },
+      {
+        "title": "The best ad I've seen all week",
+        "source": "https://defenderofthebasic.substack.com/p/the-best-ad-ive-seen-all-week",
+        "date": "2024-08-23T12:45:45+00:00",
+        "word_count": 2138
+      }
+    ]
+  },
+  "ori_discord": {
+    "public_mirror_messages": 13752,
+    "shard_messages": 16504,
+    "active_days": 470,
+    "top_channels": {
+      "general": 2303,
+      "✍️defenders-log": 2152,
+      "✝️🌅tiantmin-log": 1170,
+      "kattt-log": 1078,
+      "💸⛩️crayon-log": 949,
+      "✍️eval-log": 723,
+      "metasyns-log": 694,
+      "✡️⛩️samsenchal-log": 619,
+      "✍️walter-log": 599,
+      "🕹️oz-log": 476
+    },
+    "top_relationships": [
+      {
+        "with": "Hephaistos Fnord",
+        "weight": 1159,
+        "mentions": 1159,
+        "reactions": 0,
+        "top_channels": {
+          "✍️defenders-log": 230,
+          "☯️fnord-log": 204,
+          "general": 172,
+          "cultural-anomaly-observatory": 138,
+          "✝️🌅tiantmin-log": 77
+        }
+      },
+      {
+        "with": "Tim",
+        "weight": 855,
+        "mentions": 855,
+        "reactions": 0,
+        "top_channels": {
+          "✝️🌅tiantmin-log": 414,
+          "✍️defenders-log": 82,
+          "general": 78,
+          "metasyns-log": 42,
+          "✍️eval-log": 34
+        }
+      },
+      {
+        "with": "eval laden",
+        "weight": 811,
+        "mentions": 811,
+        "reactions": 0,
+        "top_channels": {
+          "✍️eval-log": 317,
+          "✍️defenders-log": 141,
+          "✡️⛩️samsenchal-log": 100,
+          "general": 84,
+          "✝️🌅tiantmin-log": 69
+        }
+      },
+      {
+        "with": "sasenchal",
+        "weight": 793,
+        "mentions": 793,
+        "reactions": 0,
+        "top_channels": {
+          "✡️⛩️samsenchal-log": 256,
+          "✍️walter-log": 100,
+          "general": 73,
+          "✍️defenders-log": 70,
+          "✍️eval-log": 40
+        }
+      },
+      {
+        "with": "unknown_user_4da81f082a",
+        "weight": 742,
+        "mentions": 742,
+        "reactions": 0,
+        "top_channels": {
+          "general": 221,
+          "💸⛩️crayon-log": 200,
+          "✍️⛩️pixie-log": 50,
+          "✍️defenders-log": 40,
+          "✝️🌅tiantmin-log": 35
+        }
+      },
+      {
+        "with": "Kattt",
+        "weight": 672,
+        "mentions": 672,
+        "reactions": 0,
+        "top_channels": {
+          "kattt-log": 374,
+          "✍️defenders-log": 96,
+          "general": 62,
+          "🍀🧪🧩-meme-lab-log": 17,
+          "benjaminisaac-log": 15
+        }
+      },
+      {
+        "with": "Shadow_Rebbe",
+        "weight": 541,
+        "mentions": 541,
+        "reactions": 0,
+        "top_channels": {
+          "general": 71,
+          "🤡☠️ben-g-log": 65,
+          "✍️eval-log": 57,
+          "cultural-anomaly-observatory": 52,
+          "✨pitch-jam✨": 43
+        }
+      },
+      {
+        "with": "Metasyn",
+        "weight": 499,
+        "mentions": 499,
+        "reactions": 0,
+        "top_channels": {
+          "metasyns-log": 201,
+          "general": 82,
+          "✍️defenders-log": 26,
+          "✝️🌅tiantmin-log": 25,
+          "🎵✍️franklins-log": 25
+        }
+      },
+      {
+        "with": "Pixiedust",
+        "weight": 459,
+        "mentions": 459,
+        "reactions": 0,
+        "top_channels": {
+          "✍️⛩️pixie-log": 113,
+          "🕹️oz-log": 102,
+          "💸⛩️crayon-log": 60,
+          "✍️defenders-log": 50,
+          "✝️🌅tiantmin-log": 33
+        }
+      },
+      {
+        "with": "Taijitu",
+        "weight": 436,
+        "mentions": 436,
+        "reactions": 0,
+        "top_channels": {
+          "taijitu-log": 90,
+          "✍️eval-log": 60,
+          "general": 56,
+          "✍️defenders-log": 49,
+          "✡️⛩️samsenchal-log": 30
+        }
+      }
+    ]
+  },
+  "public_receipts": [
+    "https://x.com/leo_guinan/status/2058725498184704510",
+    "https://x.com/DefenderOfBasic/status/2058724324488491361",
+    "https://x.com/teortaxesTex/status/2058442170844041381",
+    "https://x.com/marvin_panics/status/2058726783743107325",
+    "https://x.com/marvin_panics/status/2058730337526513969",
+    "https://x.com/marvin_panics/status/2058876838886117842",
+    "https://x.com/marvin_panics/status/2059089345852723679",
+    "https://x.com/marvin_panics/status/2059089558277361685",
+    "https://x.com/marvin_panics/status/2059089373799313469",
+    "https://x.com/marvin_panics/status/2059089396880523280",
+    "https://x.com/marvin_panics/status/2059089420649701530",
+    "https://x.com/marvin_panics/status/2059089445215670444",
+    "https://x.com/marvin_panics/status/2059089472059216215",
+    "https://x.com/marvin_panics/status/2059089507790606769",
+    "https://x.com/marvin_panics/status/2059089533447139748"
+  ],
+  "key_receipts": {
+    "ori_legibility_announcement": "https://x.com/marvin_panics/status/2058726783743107325",
+    "wrong_target_prediction": "https://x.com/marvin_panics/status/2058730337526513969",
+    "wrong_target_public_correction": "https://x.com/marvin_panics/status/2058876838886117842",
+    "early_access_thread_root": "https://x.com/marvin_panics/status/2059089345852723679",
+    "early_access_thread_tweet_count": 9,
+    "notable_miss": "Prediction initially targeted @OmarKamali; user corrected target to @Omar4ur/Omar Shehata; public correction posted and verified."
+  },
+  "linked_artifacts": {
+    "defender_head": "https://github.com/leo-guinan/defender-head",
+    "mind_lab_defender": "/Users/leoguinan/Projects/mind-lab-defender",
+    "ori_discord_beamline": "https://github.com/leo-guinan/ori-discord-beamline-baseline",
+    "defender_community_archive": "https://fabxmporizzqflnftavs.supabase.co/storage/v1/object/public/archives/defenderofbasic/archive.json"
+  }
+}

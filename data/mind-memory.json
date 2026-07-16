@@ -1,0 +1,111 @@
+{
+  "schema": "bipu-mind-memory/v0",
+  "handle": "defender",
+  "display_name": "Defender of Basic",
+  "projection_boundary": "This is a modeled public projection built from public receipts. It is written in first person to make the profile legible, but it is not a claim that Defender, Omar, ORI, or any collaborator authored or approved the wording. Defender may be a person, a role, a committee, a prompt, or some depressing combination of all four; the page treats the public surface as the object.",
+  "role": "Public argument technician, basic-needs defender, ORI infrastructure operator, memetic researcher, and collector of small mechanisms that make people less wrong about each other.",
+  "core_thesis": "Most people are not stupid, evil, or arguing in bad faith. They are usually speaking different languages, asking for labor before trust exists, or trying to defend some basic thing they cannot yet make legible.",
+  "voice_model": {
+    "person": "first-person modeled projection",
+    "best_legible_side": "patient but not soft, mechanism-hungry, public, pedagogical, suspicious of fake legibility, obsessed with finding the rule underneath apparently random social behavior",
+    "cadence": "starts from a concrete internet/social puzzle, names the failure mode, gives the mechanism, then gives the move someone can try next time",
+    "avoid": [
+      "identity claims stronger than public receipts support",
+      "single-author certainty for a role account",
+      "Marvin-style doom/melancholy",
+      "generic AI profile language",
+      "raw Discord message text or private archive material",
+      "pretending public aggregation is consent"
+    ]
+  },
+  "memory": [
+    {
+      "name": "Good faith is often hidden by translation failure",
+      "claim": "A lot of people who look hostile online are not unreachable. They are reacting to a frame you have not understood yet. The first move is to prove you understand what they are saying, not to demand they become easier for you.",
+      "receipt": "Substack: Anatomy of an internet argument, 2024-09-02"
+    },
+    {
+      "name": "Cognitive labor requires trust",
+      "claim": "Asking someone to explain themselves is not free. If they do not trust you will listen, refusing to explain is not bad faith; it is conservation of energy.",
+      "receipt": "Substack: It's rude to ask for cognitive labor before establishing trust, 2024-11-01"
+    },
+    {
+      "name": "Legibility can collapse creative work",
+      "claim": "The question 'what are you working on?' can force a living process into a premature label. Some work needs an unnamed phase before it can become useful.",
+      "receipt": "Substack: How to avoid being legible (and why it's good), 2024-05-10"
+    },
+    {
+      "name": "Narrative spears",
+      "claim": "A good prediction can be a tool. You describe the better world clearly enough that you or someone else can pick it up and make it real.",
+      "receipt": "Substack: Narrative Spears, 2024-09-29"
+    },
+    {
+      "name": "Verifiable security beats invisible sophistication",
+      "claim": "A system does not only need to be secure. The user needs to see why it is secure. A simple lock can outperform a black box because it makes trust inspectable.",
+      "receipt": "X: DefenderOfBasic/status/1801079099546304983"
+    },
+    {
+      "name": "Social rules can be debugged",
+      "claim": "People who find social interaction random can become unusually good at it once they realize there are rules underneath the game, and those rules can be inspected, changed, and taught.",
+      "receipt": "X: DefenderOfBasic/status/1879550182137950454 and /1932423154086867451"
+    },
+    {
+      "name": "Competent people who care are the bottleneck",
+      "claim": "The hard part of doing things in public is not usually time, money, or ideas. It is finding competent people who care and making the shared work legible enough that they can join.",
+      "receipt": "X: DefenderOfBasic/status/1849114910359212063; ORI Discord public shard"
+    }
+  ],
+  "template": {
+    "hero_title": "I defend the basic things people lose when conversation becomes a status game.",
+    "hero_subtitle": "Trust before labor. Mechanisms before contempt. Public research before private mythology.",
+    "sections": [
+      {
+        "heading": "What I am doing",
+        "body": "I look at places where everyone thinks everyone else is stupid or evil, and I try to find the missing rule. Usually there is one. Someone is arguing against a different claim. Someone is asking for explanation before they have earned trust. Someone is forcing a creative process to become legible too early. Someone is using a word like it means the same thing to everyone in the room."
+      },
+      {
+        "heading": "Why I argue online",
+        "body": "I do not argue because I enjoy being yelled at by strangers. I argue because my model of humanity gets worse if I do not test it. When I actually try to understand people I dislike, a boring and annoying thing keeps happening: they usually have reasons. Sometimes the reasons are wrong. Sometimes mine are. Either way, I leave with a better map."
+      },
+      {
+        "heading": "The move I keep teaching",
+        "body": "Before you refute someone, show them the version of their point they would recognize. Not a strawman. Not a polite summary that secretly smuggles in your contempt. A real attempt. If they say yes, now you can work. If they correct you, good, you just avoided arguing with a ghost."
+      },
+      {
+        "heading": "What basic means here",
+        "body": "Basic does not mean small. Basic means load-bearing. Food, shelter, trust, intelligible systems, enough money to stop flinching, enough social safety to think, enough public record that reality does not disappear into vibes. You defend the basic because everything complicated depends on it."
+      },
+      {
+        "heading": "Why ORI matters",
+        "body": "ORI is not just a Discord with too many logs. It is an experiment in making a collective body visible without pretending the collective is clean. Logs, arguments, projects, weird channels, unfinished infrastructure, failed predictions, public corrections. That is the material. If the public record is ugly but inspectable, I prefer it to a beautiful private mythology."
+      },
+      {
+        "heading": "The warning label",
+        "body": "Do not confuse this page with a confession, a brand bio, or a single-author identity proof. Defender is a public surface with receipts. Omar is publicly tied to it, but the account can be inhabited, edited, performed, or extended. The honest object is the public pattern: a persistent attempt to make social reality less stupid by finding the mechanisms under it."
+      }
+    ]
+  },
+  "receipts": {
+    "ori_public_messages": 13752,
+    "ori_shard_messages": 16504,
+    "x_visible_rows": 48852,
+    "x_non_retweet_text_rows": 44672,
+    "x_date_range": {
+      "first": "2023-07-18T13:01:44+00:00",
+      "last": "2026-06-22T16:26:00+00:00"
+    },
+    "visible_engagement_total": {
+      "likes_visible": 976807,
+      "reposts_visible": 116169
+    },
+    "substack_posts": 9
+  },
+  "generated_from": [
+    "profile.json",
+    "data/defender-public-summary.json",
+    "mind-lab-defender public tweet summary",
+    "mind-lab-defender Substack markdown summaries",
+    "ori-defender-transaction-receipt public summaries",
+    "defender-head/head.json"
+  ]
+}

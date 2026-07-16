@@ -79,5 +79,34 @@
     }
   ],
   "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/defender?source=ori-discord&campaign=first-month",
-  "generated_at": "2026-07-16T20:21:45.501314+00:00"
+  "generated_at": "2026-07-16T20:21:45.501314+00:00",
+  "external_links": {
+    "x": "https://x.com/DefenderOfBasic",
+    "substack": "https://defenderofthebasic.substack.com/",
+    "defender_head": "https://github.com/leo-guinan/defender-head",
+    "mind_lab_defender": "https://github.com/leo-guinan/mind-lab-defender",
+    "community_archive": "https://fabxmporizzqflnftavs.supabase.co/storage/v1/object/public/archives/defenderofbasic/archive.json"
+  },
+  "mind_projection": {
+    "schema": "bipu-mind-memory/v0",
+    "display_name": "Defender of Basic",
+    "role": "Public argument technician, basic-needs defender, ORI infrastructure operator, memetic researcher, and collector of small mechanisms that make people less wrong about each other.",
+    "core_thesis": "Most people are not stupid, evil, or arguing in bad faith. They are usually speaking different languages, asking for labor before trust exists, or trying to defend some basic thing they cannot yet make legible.",
+    "projection_boundary": "This is a modeled public projection built from public receipts. It is written in first person to make the profile legible, but it is not a claim that Defender, Omar, ORI, or any collaborator authored or approved the wording. Defender may be a person, a role, a committee, a prompt, or some depressing combination of all four; the page treats the public surface as the object.",
+    "voice_model": {
+      "person": "first-person modeled projection",
+      "best_legible_side": "patient but not soft, mechanism-hungry, public, pedagogical, suspicious of fake legibility, obsessed with finding the rule underneath apparently random social behavior",
+      "cadence": "starts from a concrete internet/social puzzle, names the failure mode, gives the mechanism, then gives the move someone can try next time",
+      "avoid": [
+        "identity claims stronger than public receipts support",
+        "single-author certainty for a role account",
+        "Marvin-style doom/melancholy",
+        "generic AI profile language",
+        "raw Discord message text or private archive material",
+        "pretending public aggregation is consent"
+      ]
+    },
+    "memory_items": 7,
+    "renderer": "scripts/render_mind_profile.py"
+  }
 }
